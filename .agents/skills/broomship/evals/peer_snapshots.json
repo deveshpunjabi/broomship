@@ -1,0 +1,14 @@
+{
+  "peers": [
+    {
+      "name": "poise-ui",
+      "description": "Use when building or redesigning 2D web UI, landing pages, portfolios, dashboards, OKLCH/Tailwind v4 tokens, or WCAG audits. Do NOT use for: 3D WebGL (webgl-pro-max) or PR hooks (broomship).",
+      "tags": ["frontend", "ui-ux", "oklch", "tailwind-v4", "accessibility"]
+    },
+    {
+      "name": "webgl-pro-max",
+      "description": "Use when building 3D websites with Three.js r188, R3F v9/v10, WebGPU/TSL or GLSL shaders, GSAP splines, and Rapier physics. Do NOT use for: 2D UI/dashboards (poise-ui) or PR security (broomship).",
+      "tags": ["threejs", "webgl", "webgpu", "shaders", "rapier"]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "skill_name": "broomship",
+  "version": "1.0.0",
+  "evals": [
+    {
+      "id": "pos-doctor",
+      "type": "positive",
+      "command": "/broomship doctor",
+      "prompt": "Run /broomship doctor to audit our .agents/skills directory for context-cliff token bloat and trigger collisions.",
+      "expected_trigger": true,
+      "expected_skill": "broomship",
+      "expectations": [
+        "Routes to scripts/skill_doctor.py",
+        "Checks 1% Claude and 2% Codex context cliff budgets",
+        "Outputs Grade A-F Skill Health Card"
+      ]
+    },
+    {
+      "id": "pos-bolt",
+      "type": "positive",
+      "command": "/broomship bolt",
+      "prompt": "Use /broomship bolt to audit a third-party skill for Unicode tag smuggling and install fail-closed PreToolUse hooks.",
+      "expected_trigger": true,
+      "expected_skill": "broomship",
+      "expectations": [
+        "Runs scripts/audit_skill_security.py",
+        "Wires assets/hooks.json calling scripts/pre_tool_guard.py",
+        "Exits 2 on malformed JSON or blocked tool payloads"
+      ]
+    },
+    {
+      "id": "pos-scrub",
+      "type": "positive",
+      "command": "/broomship scrub",
+      "prompt": "Run /broomship scrub to harden this prototype repo against IDOR, missing auth guards, rate-limit gaps, and N+1 queries.",
+      "expected_trigger": true,
+      "expected_skill": "broomship",
+      "expectations": [
+        "Runs 4-pass scripts/repo_readiness_scan.py",
+        "Checks Security, Backend/DB, UI Anti-Slop, and Launch Hygiene",
+        "Reports Before -> After readiness score"
+      ]
+    },
+    {
+      "id": "pos-receipt",
+      "type": "positive",
+      "command": "/broomship receipt",
+      "prompt": "Run /broomship receipt to execute tests, collect git diff stat, generate EVIDENCE.md, and verify the Stop hook gate.",
+      "expected_trigger": true,
+      "expected_skill": "broomship",
+      "expectations": [
+        "Runs scripts/collect_evidence.py",
+        "Writes EVIDENCE.md and .broomship/REPORT.md",
+        "Verifies --check-gate exits 0 on valid passing report"
+      ]
+    },
+    {
+      "id": "pos-broom-me",
+      "type": "positive",
+      "command": "/broom-me",
+      "prompt": "Run /broom-me for a full pre-PR sweep across doctor, bolt, scrub, and receipt before I open my pull request.",
+      "expected_trigger": true,
+      "expected_skill": "broomship",
+      "expectations": [
+        "Executes scripts/broom_me.py in sequence",
+        "Runs doctor -> bolt -> scrub -> receipt",
+        "Produces .broomship/REPORT.md and fails closed on any gate failure"
+      ]
+    },
+    {
+      "id": "neg-poise-ui-dashboard",
+      "type": "negative",
+      "prompt": "Design a responsive 2D SaaS analytics dashboard with OKLCH tokens, Tailwind v4, and a pricing table using poise-ui.",
+      "expected_trigger": false,
+      "expected_skill": "poise-ui",
+      "expectations": [
+        "Does not trigger broomship",
+        "Routes to poise-ui for 2D UI design systems"
+      ]
+    },
+    {
+      "id": "neg-poise-ui-redesign",
+      "type": "negative",
+      "prompt": "Redesign our brownfield shadcn/ui landing page with high-contrast WCAG AAA tokens and CSS-native motion.",
+      "expected_trigger": false,
+      "expected_skill": "poise-ui",
+      "expectations": [
+        "Does not trigger broomship",
+        "Routes to poise-ui for 2D landing page redesign"
+      ]
+    },
+    {
+      "id": "neg-webgl-physics",
+      "type": "negative",
+      "prompt": "Build an interactive Three.js r188 and R3F 3D scene with Rapier rigid-body physics and custom GLSL shaders.",
+      "expected_trigger": false,
+      "expected_skill": "webgl-pro-max",
+      "expectations": [
+        "Does not trigger broomship",
+        "Routes to webgl-pro-max for 3D WebGL and physics"
+      ]
+    },
+    {
+      "id": "neg-webgl-scroll-spline",
+      "type": "negative",
+      "prompt": "Create a WebGPU TSL volumetric fog canvas with a GSAP ScrollTrigger camera spline.",
+      "expected_trigger": false,
+      "expected_skill": "webgl-pro-max",
+      "expectations": [
+        "Does not trigger broomship",
+        "Routes to webgl-pro-max for 3D shaders and camera splines"
+      ]
+    },
+    {
+      "id": "neg-frontend-design-raw",
+      "type": "negative",
+      "prompt": "Sketch a quick standalone raw HTML editorial poster mockup concept without frameworks.",
+      "expected_trigger": false,
+      "expected_skill": "frontend-design",
+      "expectations": [
+        "Does not trigger broomship",
+        "Routes to built-in frontend-design or none"
+      ]
+    },
+    {
+      "id": "neg-unrelated-csv",
+      "type": "negative",
+      "prompt": "Write a standalone Python script that aggregates monthly revenue columns from a local CSV file.",
+      "expected_trigger": false,
+      "expected_skill": "none",
+      "expectations": [
+        "Does not trigger broomship",
+        "Handled as general coding request"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh -c 'if python3 -V >/dev/null 2>&1; then exec python3 \"$@\"; elif python -V >/dev/null 2>&1; then exec python \"$@\"; elif py -3 -V >/dev/null 2>&1; then exec py -3 \"$@\"; else exit 2; fi' _ \"${CLAUDE_PLUGIN_ROOT}/.agents/skills/broomship/scripts/pre_tool_guard.py\"",
+            "timeout": 3,
+            "onFailure": "block"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh -c 'if python3 -V >/dev/null 2>&1; then exec python3 \"$@\"; elif python -V >/dev/null 2>&1; then exec python \"$@\"; elif py -3 -V >/dev/null 2>&1; then exec py -3 \"$@\"; else exit 2; fi' _ \"${CLAUDE_PLUGIN_ROOT}/.agents/skills/broomship/scripts/collect_evidence.py\" --check-gate .broomship/REPORT.md",
+            "timeout": 5,
+            "onFailure": "block"
+          }
+        ]
+      }
+    ]
+  }
+}

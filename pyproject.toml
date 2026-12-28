@@ -1,0 +1,16 @@
+[project]
+name = "broomship"
+version = "1.0.0"
+description = "Zero-egress skill security firewall, fail-closed exit-2 hooks, 4-pass readiness hardener, skill doctor, and PR evidence gate for coding agents."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

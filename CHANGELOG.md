@@ -1,0 +1,8 @@
+# Changelog
+
+## [1.0.0] - 2026-12-28
+- Initial release of `broomship` (`78`-line `SKILL.md`, `191`-char trigger-bounded description with `metadata:` frontmatter).
+- Added `/broom-me` full-pipeline orchestrator (`commands/broom-me.md` + `scripts/broom_me.py`) alongside `/broomship doctor`, `/broomship bolt`, `/broomship scrub`, and `/broomship receipt`.
+- Added fail-closed `exit 2` tool guard (`pre_tool_guard.py`) blocking nested shell wrappers (`sh -c`, `bash -c`, `zsh -c`), two-step download-and-execute chains, shell glob secret reads, recursive root `chmod`/`chown`, dual-field path smuggling, encoded PowerShell flags, and malformed/empty `{}` payloads.
+- Added zero-egress Unicode/HTML-comment/AST/JS-TS security scanner (`audit_skill_security.py`) with constant-string folding, dynamic `builtins`/`getattr`/`__dict__` evasion detection, indirect `importlib` checks, and `subprocess` shell-wrapper inspection.
+- Added cross-platform fail-closed `hooks/hooks.json` (`python3` -> `python` -> `py -3` -> `exit 2`), native Windows `assets/hooks.windows.json`, interpreter-aware copy-only installers (`install.sh` / `install.ps1`), read-only 4-pass readiness scanner (`repo_readiness_scan.py`), PR proof collector (`collect_evidence.py --check-gate`), context-cliff linter (`skill_doctor.py`), multi-agent manifests (AAIF, Claude Code, OpenAI Codex marketplace & skill `openai.yaml`, Cursor, Gemini CLI), `1280x640` `assets/social-preview.jpg`, `assets/demo-sweep.png`, 100-case deterministic fixture security benchmark (`73/73` detected, `0/27` FPR), tiered `evals/`, `SECURITY.md`, and `120` pytest checks.

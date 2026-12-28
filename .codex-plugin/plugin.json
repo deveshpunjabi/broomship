@@ -1,0 +1,24 @@
+{
+  "name": "broomship",
+  "version": "1.0.0",
+  "description": "Use when auditing skills, wiring exit-2 hooks, hardening code, or proving PRs via /broom-me or /broomship. Do NOT use for: 2D UI/design systems (poise-ui) or 3D WebGL/physics (webgl-pro-max).",
+  "author": {
+    "name": "deveshpunjabi",
+    "url": "https://github.com/deveshpunjabi"
+  },
+  "repository": "https://github.com/deveshpunjabi/broomship",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "hardening",
+    "hooks",
+    "evidence",
+    "diagnostics"
+  ],
+  "skills": "./.agents/skills/broomship",
+  "interface": {
+    "displayName": "Broomship",
+    "shortDescription": "Zero-egress skill firewall, fail-closed exit-2 hooks, hardening, and PR receipts.",
+    "defaultPrompt": "Run /broom-me to audit skills, check exit-2 hooks, harden this repo, and build .broomship/REPORT.md."
+  }
+}

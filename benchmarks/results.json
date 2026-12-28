@@ -1,0 +1,12 @@
+{
+  "benchmark": "broomship-adversarial-security-corpus",
+  "total_cases": 100,
+  "adversarial_cases": 73,
+  "adversarial_detected": 73,
+  "detection_rate_pct": 100.0,
+  "benign_cases": 27,
+  "false_positives": 0,
+  "false_positive_rate_pct": 0.0,
+  "status": "PASS",
+  "failures": []
+}

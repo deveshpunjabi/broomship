@@ -1,0 +1,7 @@
+name: broomship
+version: "1.0.0"
+skill_path: "../SKILL.md"
+interface:
+  display_name: "broomship"
+  short_description: "Fail-closed security hooks, skill diagnostics, readiness scanner, and merge evidence."
+  default_prompt: "Run /broom-me for a full pre-PR security, readiness, and verification sweep."
